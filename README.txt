@@ -1,23 +1,25 @@
-# adiinnovation — Professional Website
+ADIINNOVATION WEBSITE
+=====================
 
-A responsive, animated one-page business website for adiinnovation.
+FILES
+- index.html                 Main website page
+- style.css                  Styling, responsive layout and animations
+- script.js                  Scroll reveal, navigation and back-to-top
+- assets/adiinnovation-banner.png  Your supplied brand artwork
 
-## Files
-- `index.html` — website structure and content
-- `style.css` — responsive styling and animations
-- `script.js` — scroll effects, mobile navigation and WhatsApp contact form
-- `assets/adiinnovation-poster.png` — supplied brand/service poster
+HOW TO OPEN
+1. Extract the ZIP file.
+2. Open the adiinnovation_website folder.
+3. Double-click index.html to view the website in a browser.
 
-## WhatsApp Contact
-The contact form prepares a WhatsApp message for:
-+91 85899 00277
+WHATSAPP
+The contact buttons open WhatsApp chat with +91 85899 00277.
 
-No backend is required. The form opens WhatsApp using a `wa.me` link.
+CUSTOMISE
+- Edit text and sections in index.html.
+- Change colours and layout in style.css.
+- Update WhatsApp links in index.html if your number changes.
 
-## Run locally
-Open `index.html` in a browser.
-
-For best local testing, use a simple local server, e.g. VS Code Live Server.
-
-## Edit
-Update business text, services and contact details directly in `index.html`.
+NOTE
+Bootstrap, Bootstrap Icons and Google Fonts are loaded from online CDNs.
+An internet connection is required for those external resources.
