@@ -1,122 +1,118 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#16052f">
-  <meta name="description" content="AdiInnovation delivers business intelligence, data analytics, web applications, financial analysis, UI/UX design, AI solutions and cloud applications.">
-  <title>AdiInnovation | End-to-End Digital Solutions</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="AdiInnovation — Digital, Data and Finance solutions that move businesses forward.">
+<title>AdiInnovation — Digital • Data • Finance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#15243b;--muted:#66758b;--blue:#315cf5;--cyan:#1bbbc5;--red:#ed4052;--line:#e8edf4;--paper:#f8faff;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:"DM Sans",sans-serif;background:var(--paper);overflow-x:hidden}
+a{color:inherit;text-decoration:none}.container{width:min(1160px,calc(100% - 48px));margin:auto}
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.86);backdrop-filter:blur(18px);border-bottom:1px solid rgba(220,228,239,.8)}
+nav{height:78px;display:flex;align-items:center;justify-content:space-between}.logo{font:800 23px Manrope;letter-spacing:-1.2px;color:#172840}.logo .v{color:var(--red)}.tag{display:block;font:700 9px "DM Sans";letter-spacing:3px;color:#8290a5;margin-top:2px}
+.navlinks{display:flex;align-items:center;gap:30px;font-size:13px;font-weight:600;color:#53637a}.navlinks a:hover{color:var(--blue)}
+.navbtn,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 19px;border-radius:999px;font-weight:700;font-size:13px;transition:.25s}
+.navbtn{background:var(--ink);color:white}.btn.primary{background:var(--blue);color:white;box-shadow:0 10px 25px #315cf52b}.btn.light{border:1px solid #dce4f0;background:white;color:var(--ink)}.btn:hover,.navbtn:hover{transform:translateY(-3px);box-shadow:0 14px 30px #244b9c25}
+.menu{display:none;border:0;background:none;font-size:25px;color:var(--ink)}
+.hero{padding:88px 0 82px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:50px;min-height:650px}
+.pill{display:inline-flex;align-items:center;gap:9px;padding:9px 13px;border:1px solid #dfe7ff;background:#f0f4ff;color:#3154cf;border-radius:99px;font-size:11px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 4px #1bbbc51c}
+h1,h2,h3{font-family:Manrope,sans-serif}h1{font-size:clamp(43px,5.6vw,72px);line-height:1.06;letter-spacing:-3.8px;margin:25px 0 20px;font-weight:800;color:#14243a}
+h1 span{color:var(--blue)}.intro{font-size:17px;line-height:1.85;color:var(--muted);max-width:540px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.trust{display:flex;align-items:center;gap:12px;margin-top:38px;color:#8290a5;font-size:11px;font-weight:700;letter-spacing:1.5px}.trust:before{content:"";width:35px;height:1px;background:#9eacc1}
+.hero-art{height:480px;position:relative;display:grid;place-items:center;perspective:1000px}
+.art-glow{position:absolute;width:390px;height:390px;border-radius:50%;background:radial-gradient(circle,#d9e5ff 0,#eaf1ff 48%,#f7faff 72%);filter:blur(2px)}
+.platform{position:absolute;width:390px;height:220px;bottom:52px;border-radius:30px;background:linear-gradient(135deg,#d9e5ff,#f7fbff 55%,#d5f5f4);transform:rotateX(62deg) rotateZ(-28deg);box-shadow:25px 35px 55px #6681b72b,inset 0 0 0 1px #fff}
+.core{position:relative;width:210px;height:210px;border-radius:48px;transform:rotate(-18deg) rotateY(-18deg);background:linear-gradient(145deg,#7396ff,#315cf5 55%,#1a39ae);box-shadow:inset -18px -20px 35px #152f9a88,inset 12px 12px 24px #c5d5ff88,0 35px 60px #315cf54a;animation:levitate 6s ease-in-out infinite}
+.core:before{content:"";position:absolute;inset:27px;border:1px solid #ffffff83;border-radius:35px}
+.core:after{content:"";position:absolute;width:80px;height:80px;border-radius:25px;top:65px;left:65px;background:linear-gradient(145deg,#b8f7f1,#fff);box-shadow:0 8px 28px #142f8c55}
+.orbit{position:absolute;width:350px;height:135px;border:1px solid #6c8efb88;border-radius:50%;transform:rotate(-25deg);animation:orbit 18s linear infinite}
+.orbit:after{content:"";position:absolute;width:18px;height:18px;right:27px;top:13px;border-radius:50%;background:var(--cyan);box-shadow:0 0 22px #1bbbc5}
+.float{position:absolute;background:#fff;border:1px solid #e7edf7;border-radius:16px;padding:14px 16px;box-shadow:0 18px 45px #263e6815;animation:levitate 7s ease-in-out infinite}
+.float strong{font:800 12px Manrope;display:block}.float small{font-size:10px;color:#7d8ba0}.float.one{top:48px;left:0}.float.two{right:0;bottom:70px;animation-delay:-3s}
+.bars{display:flex;align-items:end;gap:5px;height:30px;margin-top:8px}.bars b{width:7px;border-radius:5px;background:linear-gradient(#28c4c5,#5578fa)}
+@keyframes levitate{0%,100%{translate:0 0}50%{translate:0 -13px}}@keyframes orbit{to{transform:rotate(335deg)}}
+section{padding:88px 0}.section-top{text-align:center;max-width:700px;margin:0 auto 42px}.eyebrow{color:var(--blue);font-size:11px;font-weight:800;letter-spacing:2.6px;text-transform:uppercase}
+h2{font-size:clamp(30px,4vw,45px);line-height:1.16;letter-spacing:-1.8px;margin:13px 0;color:#172840}.section-top p{color:var(--muted);line-height:1.8;margin:0;font-size:15px}
+.about{background:white;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.about-inner{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:center}.about-mark{background:linear-gradient(145deg,#edf2ff,#e7fbfa);border-radius:28px;min-height:250px;display:grid;place-items:center;position:relative;overflow:hidden}.about-mark:before,.about-mark:after{content:"";position:absolute;border:1px solid #7895e855;border-radius:50%;width:230px;height:230px}.about-mark:after{width:300px;height:300px}.about-mark span{font:800 54px Manrope;color:var(--blue);z-index:1;letter-spacing:-4px;text-shadow:0 12px 25px #315cf52b}.about-copy h2{margin-top:12px}.about-copy p{color:var(--muted);line-height:1.85;font-size:15px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid var(--line);border-radius:20px;padding:27px;min-height:225px;transition:.3s;box-shadow:0 5px 18px #223b6406}.card:hover{transform:translateY(-7px);border-color:#cbd7ff;box-shadow:0 22px 45px #223b6412}.ico{width:48px;height:48px;display:grid;place-items:center;border-radius:15px;background:#eff3ff;color:var(--blue);font-size:23px;margin-bottom:22px}.card:nth-child(3n+2) .ico{background:#e9fafa;color:#119fa8}.card h3{font-size:18px;margin:0 0 9px}.card p{color:var(--muted);font-size:13px;line-height:1.75;margin:0}
+.industries{background:#f0f4fb}.industry-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.industry{background:white;border:1px solid #e5ebf4;border-radius:16px;padding:23px}.industry .symbol{font-size:22px;color:var(--blue)}.industry h3{font-size:16px;margin:13px 0 7px}.industry p{font-size:12px;color:var(--muted);line-height:1.7;margin:0}
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.step{padding:22px 18px;border-top:2px solid #cbd7f7;background:linear-gradient(180deg,#f4f7ff,transparent);border-radius:0 0 14px 14px}.step .num{font:800 12px Manrope;color:var(--blue);letter-spacing:1px}.step h3{font-size:18px;margin:13px 0 7px}.step p{font-size:13px;line-height:1.7;color:var(--muted);margin:0}
+.contact{background:#fff}.contact-panel{border-radius:26px;padding:52px 55px;background:linear-gradient(110deg,#172c50,#244b9c);color:white;display:flex;align-items:center;justify-content:space-between;gap:25px;position:relative;overflow:hidden}.contact-panel:after{content:"";position:absolute;width:350px;height:350px;border:1px solid #ffffff20;border-radius:50%;right:15%;top:-220px;box-shadow:0 0 0 35px #ffffff08,0 0 0 75px #ffffff05}.contact-panel>*{position:relative;z-index:1}.contact-panel .eyebrow{color:#9de8e7}.contact-panel h2{color:white;margin:12px 0}.contact-panel p{color:#d1ddf1;margin:0;line-height:1.7}.contact-panel .btn{background:white;color:#1b3767;white-space:nowrap}
+footer{background:white;border-top:1px solid var(--line);padding:30px 0;color:#8491a5;font-size:12px}.foot{display:flex;justify-content:space-between;align-items:center;gap:20px}.foot .logo{font-size:19px}.foot a:hover{color:var(--blue)}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:900px){.hero{gap:15px}.hero-art{transform:scale(.88)}.cards{grid-template-columns:repeat(2,1fr)}.industry-grid{grid-template-columns:repeat(2,1fr)}.about-inner{gap:30px}}
+@media(max-width:650px){.container{width:calc(100% - 34px)}nav{height:68px}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;background:white;padding:22px 25px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:20px}.navlinks.open{display:flex}.navbtn{display:none}.menu{display:block}.logo{font-size:20px}.hero{grid-template-columns:1fr;padding:68px 0 42px;gap:0}.hero h1{letter-spacing:-2.6px}.intro{font-size:15px}.hero-art{height:370px;transform:scale(.83);transform-origin:center top;margin-bottom:-40px}.float.one{left:-15px}.float.two{right:-15px}.about-inner{grid-template-columns:1fr}.about-mark{min-height:190px}.about-mark span{font-size:44px}.cards{grid-template-columns:1fr}.industry-grid{grid-template-columns:1fr 1fr}.process{grid-template-columns:1fr 1fr}.contact-panel{padding:32px 25px;display:block}.contact-panel .btn{margin-top:22px}.foot{align-items:flex-start;flex-direction:column}section{padding:68px 0}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
 </head>
 <body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
-  <nav class="navbar navbar-expand-lg navbar-dark fixed-top nav-glass">
-    <div class="container">
-      <a class="navbar-brand brand" href="#home" aria-label="AdiInnovation home">adiinno<span>V</span>ation<small>BUSINESS SOLUTIONS</small></a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-      <div class="collapse navbar-collapse" id="mainNav">
-        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
-          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
-          <li class="nav-item"><a class="nav-link" href="#why-us">Why us</a></li>
-          <li class="nav-item"><a class="nav-link" href="#process">Our process</a></li>
-          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-          <li class="nav-item"><a class="btn btn-nav" href="https://wa.me/918589900277?text=Hello%20AdiInnovation%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener"><i class="bi bi-whatsapp me-2"></i>Let's talk</a></li>
-        </ul>
-      </div>
-    </div>
-  </nav>
-
-  <main>
-    <section class="hero section-pad" id="home">
-      <div class="hero-grid"></div>
-      <div class="container position-relative">
-        <div class="row align-items-center gy-5">
-          <div class="col-lg-6">
-            <div class="eyebrow reveal"><span class="pulse-dot"></span> DIGITAL • DATA • BUSINESS</div>
-            <h1 class="hero-title reveal">Make your next<br><span class="gradient-text">big move</span><br>with digital.</h1>
-            <p class="hero-copy reveal">We turn complex business challenges into intelligent digital experiences — from powerful dashboards and custom applications to AI-powered solutions.</p>
-            <div class="d-flex flex-wrap gap-3 mt-4 reveal">
-              <a class="btn btn-primary-glow" href="https://wa.me/918589900277?text=Hello%20AdiInnovation%2C%20I%20need%20a%20business%20solution." target="_blank" rel="noopener">Start a project <i class="bi bi-arrow-up-right ms-2"></i></a>
-              <a class="btn btn-outline-light-soft" href="#services">Explore services <i class="bi bi-arrow-down ms-2"></i></a>
-            </div>
-            <div class="hero-proof reveal"><div class="proof-avatars"><span><i class="bi bi-bar-chart-fill"></i></span><span><i class="bi bi-code-slash"></i></span><span><i class="bi bi-stars"></i></span></div><div><strong>One partner. Many possibilities.</strong><small>Business-focused technology and creativity</small></div></div>
-          </div>
-          <div class="col-lg-6">
-            <div class="hero-visual reveal">
-              <div class="visual-orbit orbit-a"></div><div class="visual-orbit orbit-b"></div>
-              <div class="visual-image"><img src="assets/adiinnovation-banner.png" alt="AdiInnovation business solutions banner"></div>
-              <div class="floating-chip chip-top"><i class="bi bi-graph-up-arrow"></i><span>Insight-led decisions</span></div>
-              <div class="floating-chip chip-bottom"><i class="bi bi-lightning-charge-fill"></i><span>Ideas into impact</span></div>
-              <div class="visual-spark spark-one">✦</div><div class="visual-spark spark-two">✧</div>
-            </div>
-          </div>
-        </div>
-        <div class="scroll-cue"><span></span> SCROLL TO EXPLORE</div>
-      </div>
-    </section>
-
-    <section class="trust-strip">
-      <div class="container">
-        <div class="row g-3 text-center">
-          <div class="col-6 col-md-3"><span class="strip-icon"><i class="bi bi-lightbulb"></i></span><span>Smart thinking</span></div>
-          <div class="col-6 col-md-3"><span class="strip-icon"><i class="bi bi-diagram-3"></i></span><span>Connected solutions</span></div>
-          <div class="col-6 col-md-3"><span class="strip-icon"><i class="bi bi-speedometer2"></i></span><span>Built for performance</span></div>
-          <div class="col-6 col-md-3"><span class="strip-icon"><i class="bi bi-people"></i></span><span>People-first approach</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-pad services-section" id="services">
-      <div class="container">
-        <div class="section-heading text-center reveal"><span class="section-kicker">WHAT WE DO</span><h2>Everything your business needs<br><span class="gradient-text">to move forward.</span></h2><p>Practical expertise, creative thinking and technology — working together.</p></div>
-        <div class="row g-4 mt-3">
-          <div class="col-md-6 col-lg-3"><article class="service-card reveal"><div class="service-icon yellow"><i class="bi bi-bar-chart-line-fill"></i></div><h3>Business Intelligence</h3><p>Turn business data into clear insights, KPI reporting and confident decisions.</p><a href="#contact" class="card-link">Explore this service <i class="bi bi-arrow-up-right"></i></a></article></div>
-          <div class="col-md-6 col-lg-3"><article class="service-card reveal"><div class="service-icon blue"><i class="bi bi-graph-up-arrow"></i></div><h3>Data Analytics</h3><p>Discover patterns, trends and opportunities with meaningful data analysis.</p><a href="#contact" class="card-link">Explore this service <i class="bi bi-arrow-up-right"></i></a></article></div>
-          <div class="col-md-6 col-lg-3"><article class="service-card reveal"><div class="service-icon pink"><i class="bi bi-window-stack"></i></div><h3>Web Applications</h3><p>Modern, responsive business applications designed around your workflow.</p><a href="#contact" class="card-link">Explore this service <i class="bi bi-arrow-up-right"></i></a></article></div>
-          <div class="col-md-6 col-lg-3"><article class="service-card reveal"><div class="service-icon green"><i class="bi bi-currency-rupee"></i></div><h3>Financial Analysis & Dashboards</h3><p>Understand profitability, cash flow, costs and performance at a glance.</p><a href="#contact" class="card-link">Explore this service <i class="bi bi-arrow-up-right"></i></a></article></div>
-          <div class="col-md-6 col-lg-3"><article class="service-card reveal"><div class="service-icon purple"><i class="bi bi-bezier2"></i></div><h3>UI/UX Design</h3><p>Clean, intuitive digital experiences that make every interaction easier.</p><a href="#contact" class="card-link">Explore this service <i class="bi bi-arrow-up-right"></i></a></article></div>
-          <div class="col-md-6 col-lg-3"><article class="service-card reveal"><div class="service-icon cyan"><i class="bi bi-cpu"></i></div><h3>Artificial Intelligence</h3><p>Bring automation and AI-assisted workflows into everyday business.</p><a href="#contact" class="card-link">Explore this service <i class="bi bi-arrow-up-right"></i></a></article></div>
-          <div class="col-md-6 col-lg-3"><article class="service-card reveal"><div class="service-icon orange"><i class="bi bi-play-btn"></i></div><h3>AI Videos</h3><p>Create engaging visual content for marketing, communication and learning.</p><a href="#contact" class="card-link">Explore this service <i class="bi bi-arrow-up-right"></i></a></article></div>
-          <div class="col-md-6 col-lg-3"><article class="service-card reveal"><div class="service-icon violet"><i class="bi bi-cloud-arrow-up"></i></div><h3>Cloud Applications</h3><p>Accessible, scalable applications that help your team work from anywhere.</p><a href="#contact" class="card-link">Explore this service <i class="bi bi-arrow-up-right"></i></a></article></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="why-section section-pad" id="why-us">
-      <div class="container"><div class="row align-items-center gy-5">
-        <div class="col-lg-5 reveal"><span class="section-kicker">THE ADIINNOVATION DIFFERENCE</span><h2 class="section-title">Technology should make business <span class="gradient-text">simpler.</span></h2><p class="muted-copy">We combine business understanding with digital capabilities to create solutions that are useful, easy to adopt and designed around real outcomes.</p><a href="#contact" class="text-link">Tell us what you want to improve <i class="bi bi-arrow-up-right"></i></a></div>
-        <div class="col-lg-7"><div class="benefit-grid">
-          <div class="benefit reveal"><span>01</span><div><h3>Business-first approach</h3><p>We start with your goals, users and everyday challenges.</p></div></div>
-          <div class="benefit reveal"><span>02</span><div><h3>One connected team</h3><p>Analytics, design and development aligned under one roof.</p></div></div>
-          <div class="benefit reveal"><span>03</span><div><h3>Clear communication</h3><p>Transparent collaboration, practical recommendations and clarity.</p></div></div>
-          <div class="benefit reveal"><span>04</span><div><h3>Made to grow</h3><p>Flexible digital foundations that can evolve with your business.</p></div></div>
-        </div></div>
-      </div></div>
-    </section>
-
-    <section class="section-pad process-section" id="process">
-      <div class="container"><div class="section-heading text-center reveal"><span class="section-kicker">HOW WE WORK</span><h2>A clear path from <span class="gradient-text">idea to impact.</span></h2><p>Focused collaboration at every stage.</p></div>
-        <div class="row g-4 process-row mt-4">
-          <div class="col-md-3"><div class="process-step reveal"><div class="step-number">01</div><h3>Discover</h3><p>We listen, understand your needs and define the real problem.</p></div></div>
-          <div class="col-md-3"><div class="process-step reveal"><div class="step-number">02</div><h3>Plan</h3><p>We shape the right strategy, scope and solution roadmap.</p></div></div>
-          <div class="col-md-3"><div class="process-step reveal"><div class="step-number">03</div><h3>Create</h3><p>We design, build and refine with your feedback.</p></div></div>
-          <div class="col-md-3"><div class="process-step reveal"><div class="step-number">04</div><h3>Launch & grow</h3><p>We help you launch and keep improving over time.</p></div></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="cta-section section-pad" id="contact"><div class="container"><div class="cta-card reveal"><div class="cta-glow"></div><div class="row align-items-center gy-4 position-relative"><div class="col-lg-8"><span class="section-kicker">YOUR NEXT CHAPTER STARTS HERE</span><h2>Have a challenge?<br><span class="gradient-text">Let's build the solution.</span></h2><p>Tell us about your business, your idea or the process you want to improve.</p></div><div class="col-lg-4 text-lg-end"><a class="btn btn-whatsapp btn-lg" href="https://wa.me/918589900277?text=Hello%20AdiInnovation%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener"><i class="bi bi-whatsapp me-2"></i>Chat on WhatsApp</a><div class="phone-note">+91 85899 00277</div></div></div></div></div></section>
-  </main>
-
-  <footer class="footer"><div class="container"><div class="row gy-4 align-items-center"><div class="col-md-6"><a class="brand footer-brand" href="#home">adiinno<span>V</span>ation<small>BUSINESS SOLUTIONS</small></a><p class="footer-note">End-to-end digital solutions for businesses.</p></div><div class="col-md-6 text-md-end"><a href="https://www.adiinnovation.com" target="_blank" rel="noopener">www.adiinnovation.com</a><span class="footer-divider">•</span><a href="https://wa.me/918589900277" target="_blank" rel="noopener">WhatsApp: 8589900277</a><p class="copyright">© <span id="year"></span> AdiInnovation. All rights reserved.</p></div></div></div></footer>
-  <a class="floating-whatsapp" href="https://wa.me/918589900277?text=Hello%20AdiInnovation%2C%20I%20have%20an%20enquiry." target="_blank" rel="noopener" aria-label="Contact AdiInnovation on WhatsApp"><i class="bi bi-whatsapp"></i></a>
-  <button id="backTop" class="back-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="script.js"></script>
+<header><div class="container"><nav>
+<a class="logo" href="#home">adiinno<span class="v">V</span>ation<span class="tag">DIGITAL • DATA • FINANCE</span></a>
+<div class="navlinks" id="navlinks"><a href="#about">About</a><a href="#services">Services</a><a href="#industries">Industries</a><a href="#process">Our process</a><a href="#contact">Contact</a></div>
+<a class="navbtn" href="#contact">Let's talk <span>↗</span></a><button class="menu" id="menu" aria-label="Toggle navigation">☰</button>
+</nav></div></header>
+<main id="home">
+<div class="container hero">
+<div>
+<div class="pill"><i></i> Practical ideas. Intelligent solutions.</div>
+<h1>Make business<br><span>work smarter.</span></h1>
+<p class="intro">Digital experiences, data intelligence and financial insight — connected to help your business simplify work, make confident decisions and move forward.</p>
+<div class="actions"><a class="btn primary" href="#contact">Discuss your project ↗</a><a class="btn light" href="#services">Explore solutions ↓</a></div>
+<div class="trust">DIGITAL TRANSFORMATION &nbsp;•&nbsp; DATA &nbsp;•&nbsp; FINANCE</div>
+</div>
+<div class="hero-art" aria-label="Decorative 3D innovation artwork">
+<div class="art-glow"></div><div class="platform"></div><div class="orbit"></div><div class="core"></div>
+<div class="float one"><strong>Data intelligence</strong><small>See the bigger picture</small><div class="bars"><b style="height:35%"></b><b style="height:55%"></b><b style="height:42%"></b><b style="height:78%"></b><b style="height:65%"></b><b style="height:100%"></b></div></div>
+<div class="float two"><strong>Digital innovation</strong><small>Ideas shaped into impact</small></div>
+</div>
+</div>
+<section class="about" id="about"><div class="container about-inner">
+<div class="about-mark reveal"><span>AdiInnovation<span style="color:#ed4052"></span></span></div>
+<div class="about-copy reveal"><div class="eyebrow">About AdiInnovation</div><h2>Technology that works for people and business.</h2><p>We connect business understanding with digital capability. Our approach is simple: understand the challenge, design a practical solution and make technology useful in everyday work.</p><p>From business dashboards to custom applications, we focus on clarity, usability and measurable value.</p></div>
+</div></section>
+<section id="services"><div class="container"><div class="section-top reveal"><div class="eyebrow">What we do</div><h2>Clear solutions for complex challenges.</h2><p>Practical digital and analytical services to help your organisation operate with more clarity and confidence.</p></div>
+<div class="cards">
+<article class="card reveal"><div class="ico">◈</div><h3>Business Intelligence</h3><p>Interactive dashboards, KPI monitoring and management reporting that make performance visible.</p></article>
+<article class="card reveal"><div class="ico">⌁</div><h3>Data Analytics</h3><p>Turn raw data into useful trends, insights and opportunities for better decisions.</p></article>
+<article class="card reveal"><div class="ico">▣</div><h3>Web Applications</h3><p>Responsive business applications and workflow tools designed around your operations.</p></article>
+<article class="card reveal"><div class="ico">▤</div><h3>Financial Analysis</h3><p>Financial reporting, budgeting, variance analysis and practical performance insights.</p></article>
+<article class="card reveal"><div class="ico">✧</div><h3>AI & Automation</h3><p>Thoughtful AI and automation solutions to reduce repetitive work and improve productivity.</p></article>
+<article class="card reveal"><div class="ico">⌘</div><h3>UI/UX & Digital Design</h3><p>Clean, intuitive digital experiences that make products and services easier to use.</p></article>
+</div></div></section>
+<section class="industries" id="industries"><div class="container"><div class="section-top reveal"><div class="eyebrow">Industries & focus areas</div><h2>Built around real business needs.</h2><p>Combining sector knowledge with technology to solve practical day-to-day challenges.</p></div>
+<div class="industry-grid">
+<div class="industry reveal"><div class="symbol">✚</div><h3>Healthcare</h3><p>Hospital MIS, insurance workflows and operational analytics.</p></div>
+<div class="industry reveal"><div class="symbol">▥</div><h3>Finance</h3><p>Financial intelligence, reporting and performance analysis.</p></div>
+<div class="industry reveal"><div class="symbol">◇</div><h3>Education</h3><p>Learning platforms and student-focused digital tools.</p></div>
+<div class="industry reveal"><div class="symbol">↗</div><h3>Small Business</h3><p>Digital workflows, dashboards and business applications.</p></div>
+</div></div></section>
+<section id="process"><div class="container"><div class="section-top reveal"><div class="eyebrow">Our approach</div><h2>From first conversation to real progress.</h2><p>A straightforward process that keeps the work focused and collaborative.</p></div>
+<div class="process">
+<div class="step reveal"><div class="num">01 / DISCOVER</div><h3>Understand</h3><p>We listen, explore your goals and identify the real challenge.</p></div>
+<div class="step reveal"><div class="num">02 / PLAN</div><h3>Define</h3><p>We agree priorities, scope and a practical way forward.</p></div>
+<div class="step reveal"><div class="num">03 / CREATE</div><h3>Build</h3><p>We design, develop, test and refine with your feedback.</p></div>
+<div class="step reveal"><div class="num">04 / GROW</div><h3>Improve</h3><p>We launch, learn and help you find the next opportunity.</p></div>
+</div></div></section>
+<section class="contact" id="contact"><div class="container"><div class="contact-panel reveal">
+<div><div class="eyebrow">Let's make progress</div><h2>Have a challenge to solve?</h2><p>Tell us what you want to improve. Let's explore a practical solution together.</p></div>
+<a class="btn" href="https://wa.me/918589900277?text=Hello%20AdiInnovation%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener">Start a WhatsApp chat ↗</a>
+</div></div></section>
+</main>
+<footer><div class="container foot"><div><a class="logo" href="#home">adiinno<span class="v">V</span>ation</a><div class="tag">DIGITAL • DATA • FINANCE</div></div><div>© <span id="year"></span> adiinnovation. All rights reserved.</div><a href="https://www.adiinnovation.com">www.adiinnovation.com</a></div></footer>
+<script>
+const menu=document.getElementById('menu'),nav=document.getElementById('navlinks');
+menu.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+const io=new IntersectionObserver(items=>items.forEach(item=>{if(item.isIntersecting){item.target.classList.add('visible');io.unobserve(item.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const art=document.querySelector('.hero-art');
+if(matchMedia('(pointer:fine)').matches){art.addEventListener('pointermove',e=>{const r=art.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;art.style.transform=`rotateY(${x*4}deg) rotateX(${-y*4}deg)`});art.addEventListener('pointerleave',()=>art.style.transform='')}
+</script>
 </body>
 </html>

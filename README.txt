@@ -1,25 +1,17 @@
-ADIINNOVATION WEBSITE
-=====================
+AdiInnovation — Clean 3D Website
+=================================
+Included:
+- index.html: responsive single-page website with clean premium styling and subtle CSS 3D animation.
+- README.txt: these instructions.
 
-FILES
-- index.html                 Main website page
-- style.css                  Styling, responsive layout and animations
-- script.js                  Scroll reveal, navigation and back-to-top
-- assets/adiinnovation-banner.png  Your supplied brand artwork
+Preview:
+Extract the ZIP and open index.html in Chrome, Edge, Safari or another modern browser.
+An internet connection is used to load Google Fonts. The site itself is a self-contained HTML file.
 
-HOW TO OPEN
-1. Extract the ZIP file.
-2. Open the adiinnovation_website folder.
-3. Double-click index.html to view the website in a browser.
+Publish:
+Upload index.html to your web host's public_html folder, or deploy the folder to Netlify/Vercel.
 
-WHATSAPP
-The contact buttons open WhatsApp chat with +91 85899 00277.
-
-CUSTOMISE
-- Edit text and sections in index.html.
-- Change colours and layout in style.css.
-- Update WhatsApp links in index.html if your number changes.
-
-NOTE
-Bootstrap, Bootstrap Icons and Google Fonts are loaded from online CDNs.
-An internet connection is required for those external resources.
+Brand detail:
+The V in adiinnoVation is red throughout the design.
+WhatsApp contact button opens a chat to +91 85899 00277.
+This is a front-end showcase site; it does not include a backend enquiry database.
