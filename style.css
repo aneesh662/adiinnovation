@@ -707,3 +707,180 @@ img,svg,video,canvas{max-width:100%;height:auto}
   .service-card>a{right:16px}
   .services h2{font-size:clamp(30px,9vw,38px)}
 }
+
+
+/* FINAL DEVICE-WIDTH FIX — prevent tablet/phone layouts from being cropped */
+html {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+  scroll-padding-top: 82px;
+}
+body {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: clip;
+  position: relative;
+}
+main {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow: clip;
+}
+.site-header {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+.site-header > * { min-width: 0; }
+.section-wrap {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  padding-left: clamp(16px, 5vw, 84px);
+  padding-right: clamp(16px, 5vw, 84px);
+}
+.hero, .about, .services, .projects, .customers-section, .contact {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+.hero-copy, .enquiry-card, .about-grid, .about-content,
+.services-heading, .service-grid, .contact-main, .contact-panel {
+  min-width: 0;
+  max-width: 100%;
+}
+.hero h1, .hero-lead, .about h2, .services h2, .contact h2 {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.enquiry-card, .enquiry-card form, .enquiry-card .form-field,
+.enquiry-card .field-shell {
+  min-width: 0;
+  max-width: 100%;
+}
+.enquiry-card input, .enquiry-card select, .enquiry-card textarea {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+}
+img, picture, video, iframe, canvas, svg {
+  max-width: 100%;
+}
+
+/* Tablet and smaller laptops: stop squeezing the hero into two columns. */
+@media (max-width: 900px) {
+  .hero {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    justify-content: flex-start;
+    gap: 34px;
+    min-height: 0;
+    padding-top: clamp(42px, 7vw, 66px);
+    padding-bottom: 84px;
+  }
+  .hero-copy { width: 100%; padding: 0; }
+  .hero-lead { max-width: 620px; }
+  .enquiry-card {
+    display: block;
+    width: 100%;
+    max-width: 620px;
+    margin: 0 auto;
+  }
+  .hero-bottom { left: clamp(16px, 5vw, 48px); right: clamp(16px, 5vw, 48px); }
+  .about-grid { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .contact-main { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+}
+
+/* Phones: one readable column, no clipped headings or buttons. */
+@media (max-width: 700px) {
+  html, body { width: 100%; max-width: 100%; overflow-x: clip; }
+  .site-header {
+    height: 68px;
+    padding: 0 16px;
+    gap: 10px;
+  }
+  .brand { flex: 0 1 auto; min-width: 0; }
+  .brand-name { font-size: clamp(16px, 5vw, 20px); letter-spacing: -1px; }
+  .brand small { font-size: 6px; letter-spacing: 1.6px; }
+  .menu-toggle {
+    display: grid;
+    place-items: center;
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+    margin: 0 0 0 auto;
+    border: 1px solid #ffffff45;
+    border-radius: 12px;
+    background: #ffffff12;
+    color: #fff;
+    font-size: 23px;
+  }
+  .header-cta { display: none; }
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    width: 100%;
+    max-width: 100%;
+    padding: 12px 20px 18px;
+    flex-direction: column;
+    gap: 0;
+    background: #850018;
+    border-bottom: 1px solid #ffffff35;
+    z-index: 100;
+  }
+  .nav-links.open { display: flex; }
+  .nav-links a { display: block; padding: 14px 4px; border-bottom: 1px solid #ffffff20; }
+  .section-wrap { padding-left: 18px; padding-right: 18px; }
+  .hero { gap: 28px; padding-top: 42px; padding-bottom: 78px; }
+  .hero h1 {
+    font-size: clamp(38px, 10.5vw, 54px);
+    line-height: 1.04;
+    letter-spacing: -2px;
+    margin: 23px 0 18px;
+  }
+  .eyebrow { font-size: 9px; letter-spacing: 1.5px; }
+  .hero-lead { font-size: 14px; line-height: 1.75; }
+  .hero-actions { display: flex; flex-direction: column; align-items: stretch; gap: 13px; }
+  .hero-actions .btn { width: 100%; min-height: 48px; }
+  .hero-proof { margin-top: 28px; }
+  .enquiry-card { border-radius: 16px; }
+  .enquiry-visual-head { padding: 23px 19px 18px; }
+  .enquiry-visual-head h2 { font-size: clamp(27px, 8vw, 34px); }
+  .enquiry-card form { padding: 0 18px 4px; }
+  .enquiry-card input, .enquiry-card select, .enquiry-card textarea { font-size: 16px; }
+  .hero-bottom { left: 18px; right: 18px; bottom: 22px; }
+  .about, .services { padding-top: 58px; padding-bottom: 58px; }
+  .about h2, .services h2, .contact h2 { font-size: clamp(31px, 8.5vw, 42px); letter-spacing: -1.7px; }
+  .about-grid { grid-template-columns: minmax(0, 1fr); }
+  .about-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .services-heading { display: block; margin: 26px 0 27px; }
+  .services-heading > p { max-width: 100%; margin-top: 13px; }
+  .service-grid { grid-template-columns: minmax(0, 1fr) !important; }
+  .service-card { min-height: 0; padding: 21px 20px 58px; }
+  .service-card h3 { font-size: 17px; line-height: 1.35; }
+  .service-card p { max-width: 100%; font-size: 12px; line-height: 1.75; }
+  .industries { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+  .industries p { font-size: 12px; line-height: 1.8; }
+  .contact-main { grid-template-columns: minmax(0, 1fr); }
+  .contact-panel { width: 100%; padding: 20px; }
+  .footer-bottom { display: flex; flex-wrap: wrap; gap: 14px; }
+}
+
+/* Very narrow phones */
+@media (max-width: 380px) {
+  .section-wrap { padding-left: 15px; padding-right: 15px; }
+  .site-header { padding-left: 13px; padding-right: 13px; }
+  .hero h1 { font-size: clamp(35px, 10.3vw, 40px); }
+  .hero-bottom { left: 15px; right: 15px; }
+  .enquiry-visual-head { padding-left: 16px; padding-right: 16px; }
+  .enquiry-card form { padding-left: 14px; padding-right: 14px; }
+  .service-card { padding-left: 16px; padding-right: 16px; }
+}
