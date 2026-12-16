@@ -146,3 +146,96 @@
 @keyframes customerScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media(max-width:700px){.enquiry-visual-head{padding:24px 22px 18px}.enquiry-visual-head h2{font-size:31px}.form-orbit{right:20px;width:48px;height:48px}.enquiry-card form{padding:0 22px 3px}.customers-section{padding-top:60px;padding-bottom:55px}.customers-heading{display:block;margin:20px 0 25px}.customers-heading h2{font-size:38px}.customers-heading p{margin-top:13px}.customer-logo{min-width:205px;height:78px}.logo-track{gap:13px;animation-duration:27s}}
 @media(prefers-reduced-motion:reduce){.logo-track{animation:none}.project-card,.btn{transition:none}}
+
+
+/* COMPLETE RESPONSIVE REFINEMENT — phones, tablets and desktop */
+html,body{width:100%;max-width:100%;overflow-x:clip}
+img,svg,video,canvas{max-width:100%;height:auto}
+input,select,textarea,button{font:inherit}
+button,a{-webkit-tap-highlight-color:transparent}
+.site-header{width:100%;min-width:0}
+.hero,.about,.services,.projects,.customers-section,.contact{min-width:0}
+.hero-copy,.enquiry-card,.about-grid>*,.services-heading>*,.project-card,.contact-main>*{min-width:0}
+.enquiry-card input,.enquiry-card select,.enquiry-card textarea{font-size:16px}
+.project-info h3,.contact-detail a{overflow-wrap:anywhere}
+.footer-bottom>*{min-width:0}
+@media (min-width:701px) and (max-width:1024px){
+ .site-header{padding-left:4%;padding-right:4%}.section-wrap{padding-left:5%;padding-right:5%}
+ .nav-links{gap:17px}.nav-links a{font-size:12px}.header-cta{padding:10px 14px}
+ .hero{grid-template-columns:minmax(0,1.05fr) minmax(300px,.85fr);gap:4%;padding-top:75px}
+ h1{font-size:clamp(48px,6vw,68px)}.enquiry-card form{padding-left:23px;padding-right:23px}
+ .enquiry-visual-head{padding-left:23px;padding-right:23px}.project-grid{gap:16px}
+ .project-visual{height:235px}.project-info{padding:17px}.project-info h3{font-size:15px}
+ .about-grid{gap:5%}.contact-main{gap:7%}
+}
+@media (max-width:700px){
+ body{font-size:14px}.site-header{padding:0 18px;gap:8px}
+ .brand{min-width:0}.brand-name{font-size:19px;letter-spacing:-1.2px}
+ .brand small{font-size:7px;letter-spacing:2px}
+ .menu-toggle{width:40px;height:40px;display:grid;place-items:center;margin:0 5px 0 auto;flex:0 0 40px;border-radius:10px;background:#ffffff12}
+ .header-cta{white-space:nowrap;padding:10px 12px;font-size:10px}
+ .nav-links{z-index:30;box-shadow:0 16px 25px #41000f40}
+ .section-wrap{padding-left:20px;padding-right:20px}
+ .hero{min-height:0;padding-top:55px;padding-bottom:78px;gap:34px}
+ h1{font-size:clamp(43px,12vw,58px);letter-spacing:-2.6px;line-height:1.02}
+ .hero-lead{font-size:14px;line-height:1.75}.hero-actions{flex-wrap:wrap;gap:17px;margin-top:25px}
+ .hero-actions .btn{min-height:48px}.hero-proof{margin-top:32px}
+ .enquiry-card{width:100%;max-width:none;border-radius:16px}
+ .enquiry-visual-head{padding:24px 22px 18px}.enquiry-visual-head h2{font-size:clamp(28px,8vw,34px)}
+ .form-orbit{right:20px;top:64px}.enquiry-card form{padding-left:19px;padding-right:19px}
+ .enquiry-card .form-field{margin-top:12px}.enquiry-card .submit-btn{min-height:48px}
+ .hero-bottom{left:20px;right:20px;bottom:23px}
+ .about,.services,.projects,.customers-section,.contact{padding-top:62px;padding-bottom:60px}
+ .about-grid{gap:22px}.about h2,.services h2{font-size:clamp(35px,9vw,44px);letter-spacing:-2px}
+ .large-copy{font-size:16px;line-height:1.65}
+ .about-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px;margin-top:36px}
+ .about-stats>div{gap:9px}.about-stats strong{font-size:26px}.about-stats span{font-size:9px}
+ .about-stats .stats-note{font-size:8px}
+ .services-heading{display:block}.services-heading>p{font-size:12px}
+ .service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .service-card{padding:17px 15px;min-height:224px}.service-card h3{font-size:14px;overflow-wrap:anywhere}
+ .service-card p{font-size:10px;line-height:1.65}.service-card>a{right:14px;bottom:15px}
+ .industries p{font-size:11px}.projects-heading{display:block}
+ .projects-heading h2{font-size:clamp(36px,9vw,44px);letter-spacing:-2px}
+ .projects-heading>p{font-size:12px}.project-toolbar{gap:7px}
+ .project-filter{font-size:9px;padding:9px 12px}
+ .project-grid{grid-template-columns:minmax(0,1fr);gap:16px}
+ .project-visual{height:230px;padding:12px}.project-info{padding:16px;gap:10px}
+ .project-info h3{font-size:15px}.project-info p{font-size:10px}
+ .project-type{font-size:7px;letter-spacing:1px}.projects-bottom{line-height:1.7}
+ .customers-heading{display:block}.customers-heading h2{font-size:clamp(34px,8.8vw,40px);letter-spacing:-1.8px}
+ .customers-heading p{font-size:11px}.logo-marquee{padding:12px 0 15px}
+ .logo-track{gap:11px}.customer-logo{min-width:190px;height:72px;padding:11px 13px;gap:10px}
+ .customer-logo b{font-size:11px}.customer-logo small{font-size:7px}
+ .customer-symbol{width:34px;height:34px;flex-basis:34px}
+ .customers-footnote{font-size:6px;line-height:1.7}
+ .contact-main{grid-template-columns:minmax(0,1fr);gap:25px;padding:25px 0 45px}
+ .contact h2{font-size:clamp(46px,12vw,58px);letter-spacing:-2.5px}
+ .contact-main>div:first-child>p{font-size:12px}.contact-panel{padding:22px 20px}
+ .contact-whatsapp{font-size:22px}
+ .footer-bottom{display:grid;grid-template-columns:1fr auto;gap:17px;padding-top:19px}
+ .footer-bottom>span{grid-column:1/-1;grid-row:2}
+ .back-top{justify-self:end;font-size:8px}
+}
+@media (max-width:390px){
+ .site-header{padding:0 13px}.brand-name{font-size:17px}
+ .header-cta{padding:9px 10px;font-size:9px}.section-wrap{padding-left:16px;padding-right:16px}
+ .hero{padding-top:45px}.hero-actions{align-items:flex-start;flex-direction:column}
+ .hero-actions .btn{width:100%}.service-card{min-height:235px;padding:14px 12px}
+ .service-card h3{font-size:13px}.service-card p{font-size:9px}
+ .project-visual{height:205px}
+ .rotary-art,.real-content,.academy-content,.nuvly-content,.restaurant-content,.salon-content{padding-left:20px;padding-right:20px}
+ .rotary-art strong,.real-content strong,.nuvly-content strong,.restaurant-content strong{font-size:26px}
+ .salon-content strong{font-size:25px}.project-info{padding:14px 12px}
+ .project-info h3{font-size:14px}.project-open{width:32px;height:32px;flex-basis:32px}
+ .enquiry-visual-head{padding-left:18px;padding-right:18px}
+ .enquiry-card form{padding-left:16px;padding-right:16px}
+ .form-orbit{width:42px;height:42px;right:15px}
+ .form-assurance{font-size:6px;letter-spacing:.8px}.about-stats{column-gap:8px}
+}
+@media (max-width:340px){
+ .header-cta{display:none}.service-grid{grid-template-columns:1fr}
+ .service-card{min-height:190px}.project-filter{padding:8px 10px}
+ .about-stats{grid-template-columns:1fr 1fr}
+}
+@media(prefers-reduced-motion:reduce){.logo-track{animation:none}.project-card,.btn{transition:none}}
