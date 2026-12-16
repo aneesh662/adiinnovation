@@ -666,3 +666,44 @@ main{width:100%;min-width:0}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+
+
+
+/* Responsive finishing layer — retain the original service-card design */
+*,*::before,*::after{box-sizing:border-box}
+html,body{max-width:100%;overflow-x:hidden}
+img,svg,video,canvas{max-width:100%;height:auto}
+.section-wrap{padding-left:clamp(16px,5vw,84px);padding-right:clamp(16px,5vw,84px)}
+.service-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;min-width:0}
+.service-card{min-width:0;overflow-wrap:anywhere}
+.service-card h3,.service-card p{overflow-wrap:anywhere;word-break:normal}
+.service-card>a{z-index:1}
+@media(max-width:900px){
+  .service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .service-card{min-height:225px;padding:22px 20px 54px}
+  .service-card h3{font-size:16px;line-height:1.35}
+  .service-card p{font-size:11px;line-height:1.7}
+}
+@media(max-width:700px){
+  .section-wrap{padding-left:18px;padding-right:18px}
+  .services{padding-top:54px;padding-bottom:54px}
+  .services-heading{display:block;margin:28px 0 28px}
+  .services-heading>p{max-width:100%;margin-top:14px;font-size:13px;line-height:1.75}
+  .service-grid{grid-template-columns:minmax(0,1fr);border-top:1px solid #ffffff35;border-left:1px solid #ffffff35;gap:0}
+  .service-card{min-height:0;padding:21px 20px 58px}
+  .service-icon{font-size:25px}
+  .service-no{right:20px;top:25px}
+  .service-card h3{font-size:17px;margin:22px 0 9px;max-width:calc(100% - 24px)}
+  .service-card p{font-size:12px;line-height:1.75;max-width:100%;margin-bottom:12px}
+  .service-card>a{right:19px;bottom:17px;width:30px;height:30px}
+  .industries{display:flex;align-items:flex-start;flex-direction:column;gap:9px;margin-top:28px}
+  .industries p{font-size:12px;line-height:1.9}
+}
+@media(max-width:380px){
+  .section-wrap{padding-left:15px;padding-right:15px}
+  .service-card{padding-left:16px;padding-right:16px}
+  .service-no{right:16px}
+  .service-card>a{right:16px}
+  .services h2{font-size:clamp(30px,9vw,38px)}
+}

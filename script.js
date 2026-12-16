@@ -18,7 +18,7 @@ form.addEventListener('submit', (event) => {
     `Phone: ${phone}`,
     `Interested in: ${service}`,
     `Message: ${message}`
-  ].join('\\n');
+  ].join('\n');
 
   window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
 });
@@ -103,4 +103,17 @@ document.addEventListener('keydown', (event) => {
 // Customer logo links currently use href="#" placeholders until destination URLs are supplied.
 document.querySelectorAll('.customer-logo[href="#"]').forEach(link => {
   link.addEventListener('click', event => event.preventDefault());
+});
+
+// Keep mobile navigation state and accessibility labels synchronised.
+function closeMobileNav(){
+  if(!nav || !menuButton) return;
+  nav.classList.remove('open');
+  menuButton.setAttribute('aria-expanded','false');
+  menuButton.setAttribute('aria-label','Open navigation');
+  menuButton.textContent='☰';
+}
+document.addEventListener('keydown',event=>{if(event.key==='Escape') closeMobileNav();});
+document.addEventListener('click',event=>{
+  if(nav && menuButton && !nav.contains(event.target) && !menuButton.contains(event.target)) closeMobileNav();
 });
