@@ -28,11 +28,13 @@ const nav = document.querySelector('.nav-links');
 menuButton.addEventListener('click', () => {
   const isOpen = nav.classList.toggle('open');
   menuButton.setAttribute('aria-expanded', String(isOpen));
+  menuButton.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
   menuButton.textContent = isOpen ? '✕' : '☰';
 });
 nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
   nav.classList.remove('open');
   menuButton.setAttribute('aria-expanded', 'false');
+  menuButton.setAttribute('aria-label', 'Open navigation');
   menuButton.textContent = '☰';
 }));
 
@@ -78,4 +80,21 @@ document.querySelectorAll('.project-open').forEach(button => {
       if (event.key === 'Escape') { close(); document.removeEventListener('keydown', esc); }
     });
   });
+});
+
+
+// Close the mobile navigation when tapping outside it or pressing Escape.
+document.addEventListener('click', (event) => {
+  if (!nav.contains(event.target) && !menuButton.contains(event.target)) {
+    nav.classList.remove('open');
+    menuButton.setAttribute('aria-expanded', 'false');
+    menuButton.textContent = '☰';
+  }
+});
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') {
+    nav.classList.remove('open');
+    menuButton.setAttribute('aria-expanded', 'false');
+    menuButton.textContent = '☰';
+  }
 });

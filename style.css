@@ -239,3 +239,208 @@ button,a{-webkit-tap-highlight-color:transparent}
  .about-stats{grid-template-columns:1fr 1fr}
 }
 @media(prefers-reduced-motion:reduce){.logo-track{animation:none}.project-card,.btn{transition:none}}
+
+
+/* FIXED NAVBAR — remains visible while the page scrolls */
+html{scroll-padding-top:90px}
+.site-header{
+  position:fixed !important;
+  top:0;
+  left:0;
+  right:0;
+  width:100%;
+  z-index:1000;
+  box-sizing:border-box;
+}
+body{padding-top:88px}
+section[id],main [id]{scroll-margin-top:96px}
+@media(max-width:700px){
+  body{padding-top:72px}
+  html{scroll-padding-top:76px}
+  .site-header{height:72px}
+  .nav-links{top:72px}
+  section[id],main [id]{scroll-margin-top:80px}
+}
+
+
+/* FULL NAVBAR RESPONSIVENESS — compact menu for tablets and phones */
+@media (max-width:900px){
+  body{padding-top:78px}
+  html{scroll-padding-top:84px}
+  .site-header{
+    height:78px;
+    padding-left:clamp(14px,4vw,30px);
+    padding-right:clamp(14px,4vw,30px);
+    gap:10px;
+  }
+  .brand{flex:0 1 auto;min-width:0}
+  .brand-name{font-size:clamp(17px,2.5vw,21px);white-space:nowrap}
+  .brand small{font-size:7px;letter-spacing:2px}
+  .menu-toggle{
+    display:grid;
+    place-items:center;
+    width:44px;
+    height:44px;
+    flex:0 0 44px;
+    margin:0 0 0 auto;
+    border:1px solid #ffffff38;
+    border-radius:12px;
+    background:#ffffff12;
+    color:#fff;
+    font-size:23px;
+    line-height:1;
+    cursor:pointer;
+  }
+  .menu-toggle:focus-visible,.nav-links a:focus-visible{
+    outline:2px solid #ffd0c9;
+    outline-offset:4px;
+  }
+  .header-cta{display:none}
+  .nav-links{
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    right:0;
+    z-index:1001;
+    max-height:calc(100dvh - 78px);
+    overflow-y:auto;
+    padding:18px clamp(20px,7vw,44px) 24px;
+    flex-direction:column;
+    align-items:stretch;
+    gap:0;
+    background:rgba(117,0,22,.98);
+    border-top:1px solid #ffffff25;
+    border-bottom:1px solid #ffffff35;
+    box-shadow:0 18px 30px #41000f55;
+    backdrop-filter:blur(18px);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{
+    display:flex;
+    align-items:center;
+    min-height:48px;
+    padding:10px 2px;
+    border-bottom:1px solid #ffffff20;
+    font-size:15px;
+  }
+  .nav-links a:last-child{border-bottom:0}
+}
+@media (max-width:700px){
+  body{padding-top:72px}
+  html{scroll-padding-top:78px}
+  .site-header{height:72px;padding-left:13px;padding-right:13px}
+  .nav-links{max-height:calc(100dvh - 72px)}
+  section[id],main [id]{scroll-margin-top:80px}
+}
+@media (max-width:360px){
+  .site-header{padding-left:10px;padding-right:10px}
+  .brand-name{font-size:16px;letter-spacing:-1px}
+  .brand small{font-size:6px;letter-spacing:1.5px}
+  .menu-toggle{width:40px;height:40px;flex-basis:40px}
+}
+
+
+/* RESPONSIVE BACKGROUND SYSTEM — full-page gradients and decorative lighting */
+:root{
+  --page-red:#b50920;
+  --page-deep:#760014;
+  --page-glow:rgba(255,118,126,.18);
+}
+html{background:var(--page-red);min-height:100%;scroll-behavior:smooth}
+body{
+  min-height:100vh;
+  background:
+    radial-gradient(ellipse at 8% 8%,rgba(255,116,124,.18),transparent 34rem),
+    radial-gradient(ellipse at 92% 34%,rgba(70,0,13,.16),transparent 38rem),
+    linear-gradient(145deg,#b50920 0%,#a9061c 48%,#850018 100%);
+  background-repeat:no-repeat;
+  background-size:100% 100%;
+  background-attachment:scroll;
+}
+.ambient{
+  width:min(52vw,520px);
+  height:min(52vw,520px);
+  max-width:520px;
+  max-height:520px;
+  opacity:.8;
+  overflow:hidden;
+}
+.ambient-one{left:clamp(-260px,-18vw,-90px)}
+.ambient-two{right:clamp(-300px,-20vw,-100px)}
+.hero{
+  position:relative;
+  isolation:isolate;
+  background:
+    radial-gradient(ellipse at 8% 28%,rgba(255,255,255,.035),transparent 48%),
+    transparent;
+}
+.about,.projects,.customers-section,.contact,.services{
+  position:relative;
+  isolation:isolate;
+}
+.about{
+  background:
+    radial-gradient(ellipse at 100% 0%,rgba(181,9,32,.045),transparent 42%),
+    var(--cream);
+}
+.services{
+  background:
+    radial-gradient(ellipse at 0% 0%,rgba(255,255,255,.10),transparent 38%),
+    radial-gradient(ellipse at 100% 100%,rgba(50,0,10,.16),transparent 45%),
+    linear-gradient(135deg,#ad071e,#970019 55%,#850018);
+}
+.projects{
+  background:
+    radial-gradient(ellipse at 100% 0%,rgba(181,9,32,.055),transparent 38%),
+    #fff8f6;
+}
+.customers-section{
+  background:
+    radial-gradient(ellipse at 50% 0%,rgba(181,9,32,.035),transparent 55%),
+    #fff;
+}
+.contact{
+  background:
+    radial-gradient(ellipse at 90% 0%,rgba(255,110,120,.13),transparent 42%),
+    linear-gradient(135deg,#760014,#650010);
+}
+/* Prevent decorative background layers from causing horizontal scroll. */
+.ambient{max-width:100vw}
+@media(max-width:900px){
+  body{
+    background:
+      radial-gradient(ellipse at 0% 4%,rgba(255,125,132,.15),transparent 25rem),
+      linear-gradient(155deg,#b50920 0%,#a0061b 58%,#850018 100%);
+    background-attachment:scroll;
+  }
+  .ambient-one{width:68vw;height:68vw;left:-34vw;top:95px}
+  .ambient-two{width:72vw;height:72vw;right:-38vw;top:760px}
+}
+@media(max-width:700px){
+  body{
+    background:
+      radial-gradient(ellipse at 0% 0%,rgba(255,130,137,.14),transparent 18rem),
+      linear-gradient(160deg,#b50920 0%,#a0061b 52%,#850018 100%);
+    background-attachment:scroll;
+  }
+  .ambient{filter:blur(12px);opacity:.55}
+  .ambient-one{width:78vw;height:78vw;left:-42vw;top:90px}
+  .ambient-two{width:82vw;height:82vw;right:-46vw;top:850px}
+  .hero{
+    background:
+      radial-gradient(ellipse at 100% 10%,rgba(255,255,255,.045),transparent 65%);
+  }
+  .about,.services,.projects,.customers-section,.contact{
+    background-attachment:scroll;
+    background-size:cover;
+  }
+  .logo-marquee{max-width:100vw}
+}
+@media(max-width:390px){
+  .ambient-one{width:86vw;height:86vw;left:-50vw}
+  .ambient-two{width:90vw;height:90vw;right:-54vw}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+}
