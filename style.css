@@ -239,3 +239,25 @@ button,a{-webkit-tap-highlight-color:transparent}
  .about-stats{grid-template-columns:1fr 1fr}
 }
 @media(prefers-reduced-motion:reduce){.logo-track{animation:none}.project-card,.btn{transition:none}}
+
+
+/* FIXED NAVBAR — remains visible while the page scrolls */
+html{scroll-padding-top:90px}
+.site-header{
+  position:fixed !important;
+  top:0;
+  left:0;
+  right:0;
+  width:100%;
+  z-index:1000;
+  box-sizing:border-box;
+}
+body{padding-top:88px}
+section[id],main [id]{scroll-margin-top:96px}
+@media(max-width:700px){
+  body{padding-top:72px}
+  html{scroll-padding-top:76px}
+  .site-header{height:72px}
+  .nav-links{top:72px}
+  section[id],main [id]{scroll-margin-top:80px}
+}

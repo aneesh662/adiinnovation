@@ -79,3 +79,20 @@ document.querySelectorAll('.project-open').forEach(button => {
     });
   });
 });
+
+
+// Close the mobile navigation when tapping outside it or pressing Escape.
+document.addEventListener('click', (event) => {
+  if (!nav.contains(event.target) && !menuButton.contains(event.target)) {
+    nav.classList.remove('open');
+    menuButton.setAttribute('aria-expanded', 'false');
+    menuButton.textContent = '☰';
+  }
+});
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') {
+    nav.classList.remove('open');
+    menuButton.setAttribute('aria-expanded', 'false');
+    menuButton.textContent = '☰';
+  }
+});
